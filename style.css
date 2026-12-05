@@ -1,0 +1,164 @@
+@font-face {
+      font-family: "ZilatErasBold";
+      src: url("ERASBD.TTF") format("truetype");
+      font-weight: normal;
+      font-style: normal;
+    }
+
+    :root {
+      --bg-page: #F7F6F2;
+      --bg-box: #FFFFFF;
+      --text-main: #181513;
+      --title-color: #181513;
+      --border-main: #181513;
+      --accent: #181513;
+      --toggle-bg: #ECEAE3;
+      --on-accent: #FFFFFF;
+    }
+
+    body.dark {
+      --bg-page: #181513;
+      --bg-box: #201C19;
+      --text-main: #FFFFFF;
+      --title-color: #DE7D00;
+      --border-main: #DE7D00;
+      --accent: #FFFFFF;
+      --toggle-bg: #26211E;
+      --on-accent: #181513;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      font-family: "ZilatErasBold", Arial, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      padding: 28px 20px 48px;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .logo-box {
+      border: 2px solid var(--border-main);
+      background-color: var(--bg-box);
+      padding: 8px 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .logo-box img {
+      height: 34px;
+      width: auto;
+      max-width: 190px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .theme-switch {
+      display: inline-flex;
+      align-items: center;
+      background-color: var(--toggle-bg);
+      border: 2px solid var(--border-main);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .theme-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-main);
+      padding: 6px 11px;
+      font-size: 11px;
+      cursor: pointer;
+    }
+
+    .theme-btn.active {
+      background-color: var(--border-main);
+      color: var(--on-accent);
+    }
+
+    h1 {
+      margin: 0 0 24px;
+      text-align: center;
+      font-size: 22px;
+      color: var(--title-color);
+      text-decoration: underline;
+      text-underline-offset: 6px;
+      text-decoration-thickness: 2px;
+    }
+
+    .warning-box {
+      border: 2px solid var(--border-main);
+      background-color: var(--bg-box);
+      padding: 16px 18px;
+      margin-bottom: 22px;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .warn-icon {
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      color: var(--accent);
+      margin-top: 2px;
+    }
+
+    .warning-text {
+      font-size: 13px;
+      line-height: 1.5;
+      color: var(--text-main);
+    }
+
+    .paragraphs-box {
+      border: 2px solid var(--border-main);
+      background-color: var(--bg-box);
+      padding: 22px 24px;
+    }
+
+    h2 {
+      margin: 18px 0 6px;
+      font-size: 15px;
+      color: var(--title-color);
+    }
+
+    h2:first-child {
+      margin-top: 0;
+    }
+
+    p {
+      margin: 0 0 14px;
+      font-size: 13px;
+      line-height: 1.6;
+      color: var(--text-main);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    code {
+      padding: 2px 6px;
+      border: 1px solid var(--border-main);
+      border-radius: 4px;
+      font-size: 12px;
+      background-color: var(--toggle-bg);
+      color: var(--text-main);
+    }

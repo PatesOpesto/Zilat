@@ -1,11 +1,80 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Règles de confidentialité — Zilat</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+  <div class="container">
+    <div class="top-bar">
+      <div class="logo-box">
+        <img id="zilat-logo" src="zilat.png" alt="Logo Zilat">
+      </div>
+
+      <div class="theme-switch" role="group" aria-label="Choix du thème">
+        <button type="button" id="btn-light" class="theme-btn active">Clair</button>
+        <button type="button" id="btn-dark" class="theme-btn">Sombre</button>
+      </div>
+    </div>
+
+    <h1>Notice d'utilisation et contrat utilisateur</h1>
+
+    <div class="warning-box">
+      <svg class="warn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+        <line x1="12" y1="9" x2="12" y2="13"></line>
+        <line x1="12" y1="17" x2="12.01" y2="17"></line>
+      </svg>
+      <div class="warning-text">
+        L'utilisation de Zilat est strictement interdite lors des évaluations, examens ou tests notés. Si tu utilises cette extension pour tricher, tu en assumes l'entière responsabilité et son créateur décline toute responsabilité dans les limites prévues par la loi. Zilat a été conçue dans un but éducatif uniquement. En cliquant sur le bouton ci-dessous, tu acceptes le cadre d'utilisation entièrement et sans réserves.
+      </div>
+    </div>
+
+    <div class="paragraphs-box">
+      <h2>1. But du projet</h2>
+      <p>
+        Zilat est un projet expérimental développé dans un but purement éducatif afin d'explorer
+        le fonctionnement des extensions Chrome (Manifest V3), l'interaction avec le DOM, la capture
+        de zone et l'utilisation d'une API d'intelligence artificielle multimodale sur des exercices d'entraînement.
+        L'extension peut être utilisée pour s'entraîner ou faire des blagues entre amis, mais son utilisation
+        en contrôle, examen ou activité notée de quelque nature que ce soit est interdite.
+      </p>
+
+      <h2>2. Responsabilité de l'utilisateur</h2>
+      <p>
+        En installant ou en utilisant cette extension, l'utilisateur s'engage à respecter le
+        règlement de son établissement ou de sa plateforme. Toute utilisation frauduleuse lors
+        d'une évaluation relève de la seule responsabilité de l'utilisateur. En tant que créateur
+        de Zilat, je ne cautionne pas cet usage et je décline toute responsabilité, dans les
+        limites prévues par la loi, quant aux conséquences d'une triche, d'un manquement aux
+        règles d'une évaluation ou d'une réponse erronée générée par l'IA.
+      </p>
+
+      <h2>3. Fonctionnement de l'IA et données</h2>
+      <p>
+        Les fonctionnalités d'analyse de sélection et de capture de zone reposent sur une API d'IA.
+        Le modèle actuellement configuré est <code>qwen/qwen3.8-omni-flash:free</code> via xKiro.
+        Zilat ne conserve aucune image ni aucun texte de façon permanente : les éléments sélectionnés
+        ou capturés sont uniquement transmis pour obtenir une réponse, puis traités selon ton réglage
+        (affichage ou clic automatique).
+      </p>
+
+      <h2>4. Peines encourues en cas de triche</h2>
+      <p>
+        En cas de fraude ou de tentative de fraude lors d'une évaluation, d'un examen ou d'un concours,
+        l'utilisateur s'expose à des sanctions disciplinaires pouvant aller de l'annulation
+        de l'épreuve ou de la session jusqu'au blâme, à l'exclusion ou à l'interdiction de passer
+        des examens et de s'inscrire dans l'enseignement public pendant plusieurs années (jusqu'à 5 ans),
+        sans préjudice des sanctions prévues par le règlement intérieur de l'établissement. Dans les cas les
+        plus graves (fraude aux examens et concours publics, faux et usage de faux ou usurpation d'identité),
+        des poursuites pénales sont également encourues, pouvant aller jusqu'à plusieurs années d'emprisonnement
+        et des amendes importantes selon la loi.
+      </p>
+    </div>
+  </div>
+
+  <script src="notice.js"></script>
 </body>
 </html>
